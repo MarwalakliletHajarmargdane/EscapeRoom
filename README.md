@@ -23,4 +23,4 @@ Projet interactif **Escape Room** développé sous **Unity 6** (`6000.6.9f1`) en
 - [ ] La porte de sortie (`ExitDoor`) s'ouvre lorsque la condition / l'objet requis est validé.
 
 ## Démonstration vidéo
-- Ajoute ici le lien vers la vidéo de démonstration ou le fichier vidéo uploadé dans le dépôt / Releases.
+- Vidéo de démonstration — Escape Room (720p)](TON_LIEN_GOOGLE_DRIVE).
